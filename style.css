@@ -1,0 +1,107 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  width: 1000px;
+  margin: 10px auto;
+  border: 5px solid rgb(208, 203, 203);
+  border-radius: 20px;
+}
+
+.hero-section {
+  text-align: center;
+  background-image: url("./indore-background.jpeg");
+  background-size: cover;
+  /* background-position: center; */
+  height: 90vh;
+  padding: 50px 20px;
+  color: white;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-section__title {
+  background-color: rgb(159, 85, 159);
+  margin-bottom: 15px;
+}
+
+.hero-section__description {
+  background-color: darkcyan;
+}
+
+.activities-section {
+  text-align: center;
+  height: 50vh;
+  background-color: rgb(190, 181, 169);
+  /* padding: 15px; */
+  color: rgba(57, 57, 57, 0.82);
+}
+
+.activities-section__activities {
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border: 2px solid red; */
+}
+
+.activities-section__title {
+  margin-bottom: 15px;
+  padding-top: 15px;
+}
+
+.activities-section__activity--img {
+  width: 100px;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.activities-section__activity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px;
+}
+
+.activities-section__activity--img {
+  padding-bottom: 10px;
+}
+.activities-section__activity--title {
+  padding-bottom: 30px;
+}
+
+.guide-section__avatar {
+  width: 150px;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  padding-right: 20px;
+}
+
+.guide-section {
+  color: #2b2839;
+  background-color: #ddebf8;
+  width: 400px;
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 6px solid #d8cefe;
+}
+
+.guide-section__title,
+.guide-section__description {
+  padding-bottom: 20px;
+}
